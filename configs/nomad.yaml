@@ -1,19 +1,9 @@
 services:
-  # api_host: "localhost"
   api_port: 80
   api_base_path: "/backend"
   upload_limit: 1000
-  #admin_user_id: ""
   upload_members_group_search_enabled: true
   https: true
-
-#fs:
-#  north_home_external: ""
-#  public_external: ""
-#  staging_external: ""
-
-#client:
-#  url: ""
 
 oasis:
   is_oasis: true
@@ -28,9 +18,9 @@ plugins:
       nomad_north_voila.north_tools:voila:
         north_tool:
           image: ghcr.io/nomad-hzb/hzb-emil-image/jupyter:main
-  # We only include our schema here. Without the explicit include, all plugins will be
-  # loaded. Many build in plugins require more dependencies. Install nomad-lab[parsing]
-  # to make all default plugins work.
+    # We only include our schema here. Without the explicit include, all plugins will be
+    # loaded. Many build in plugins require more dependencies. Install nomad-lab[parsing]
+    # to make all default plugins work.
     include: [
     "nomad_hzb_emil.schema_packages:tfc_schema_package",
     "nomad_hzb_emil.schema_packages:emil_package_entry_point",
