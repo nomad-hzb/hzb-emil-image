@@ -47,7 +47,6 @@ jupyter = [
   "ipyvuetify",
   "pyvis",
 ]
-#dev = ["nomad-lab[parsing, infrastructure, dev]==1.4.3"]
 gpu-action = []
 cpu-action = []
 
@@ -57,9 +56,8 @@ dev = ["nomad-lab[infrastructure, dev]==2.0.1"]
 extra-index-url = [
   "https://gitlab.mpcdf.mpg.de/api/v4/projects/2187/packages/pypi/simple",
 ]
-override-dependencies = ["pyzmq; sys_platform == 'never'"] # to avoid concurrent installation in jupyter image
-constraint-dependencies = ["hyperspy>=1.7.6", "flatdict>=4.1.0"]
 prerelease = "if-necessary-or-explicit"
+constraint-dependencies = ["flatdict>=4.1.0","hyperspy>=1.7.6", "pyzmq==27.0.2"]
 
 [tool.setuptools.packages.find]
 exclude = ["gui*", "docs*", "config*"]
