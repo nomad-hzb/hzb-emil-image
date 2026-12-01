@@ -34,7 +34,7 @@ repository = "https://github.com/nomad-hzb/hzb-emil-image"
 plugins = [
   'nomad-baseclasses @ git+https://github.com/nomad-hzb/nomad-baseclasses.git',
   'nomad-hzb-emil @ git+https://github.com/nomad-hzb/nomad-hzb-emil.git',
-  "pynxtools==0.15.0",
+  "pynxtools>=0.17.0",
   "nomad-north-voila>=0.1.15",
   "nomad-north-jupyter>=0.2.6",
   "nomad-gui==2.0.1",
@@ -66,7 +66,8 @@ dev = ["nomad-lab[infrastructure, dev]==2.0.1"]
 extra-index-url = [
   "https://gitlab.mpcdf.mpg.de/api/v4/projects/2187/packages/pypi/simple",
 ]
-constraint-dependencies = ["flatdict>=4.1.0","hyperspy>=1.7.6", "pyzmq==27.0.2"]
+override-dependencies = ["pyzmq; sys_platform == 'never'"] # to avoid concurrent installation in jupyter image
+constraint-dependencies = ["hyperspy>=1.7.6", "flatdict>=4.1.0"]
 prerelease = "if-necessary-or-explicit"
 
 [tool.setuptools.packages.find]
