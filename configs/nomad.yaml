@@ -29,14 +29,18 @@ plugins:
       "nomad_hzb_emil.apps:emil_lab_voila_app",
       "nomad_hzb_emil.apps:hzb_eln_app",
       "nomad_hzb_emil.apps:scala_eln_app",
+      "pynxtools.nomad.apps:nexus_app",
 
       "nomad_hzb_emil.schema_packages:emil_package_entry_point",
       "nomad_hzb_emil.schema_packages:se_aid_schema_package",
       "nomad_hzb_emil.schema_packages:tfc_schema_package",
+      "pynxtools.nomad.schema_packages:nexus_data_converter",
+      "pynxtools.nomad.schema_packages:nexus_schema",
 
       "nomad_hzb_emil.parsers:prevac_sputtering_parser",
       "nomad_hzb_emil.parsers:se_aid_xps_parser",
       "nomad_hzb_emil.parsers:tfc_xrf_parser",
+      "pynxtools.nomad.parsers:nexus_parser",
       "nomad_hzb_emil.parsers:emil_general_process_parser",  # fallback always at the end
     ]
 
